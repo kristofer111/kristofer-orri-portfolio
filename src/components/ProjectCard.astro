@@ -2,6 +2,9 @@
 import "../styles/global.css"
 import "../styles/project-card.css"
 import type {Project} from "../data/projects.ts";
+import {images} from "../data/projects.ts";
+import Image from "astro/components/Image.astro";
+
 
 interface Props {
     project: Project
@@ -13,11 +16,13 @@ const { project } = Astro.props
 <div class="project-card">
 
     <div class="project-image-container">
-        <img
+        <Image
+            src={images[project.image]}
+            widths={[420, 860]}
+            alt={project.title}
+            loading="lazy"
             class="project-image"
-            src={project.image}
-            alt="Screenshot of the Any project"
-        >
+        />
     </div>
 
     <div class="text-content">
