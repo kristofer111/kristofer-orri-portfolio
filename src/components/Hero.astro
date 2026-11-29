@@ -1,7 +1,9 @@
 ---
+import Image from "astro/components/Image.astro";
 import "../styles/global.css"
 import "../styles/hero.css"
 import Clock from "./Clock.astro";
+import profilePic from '../assets/images/profile-picture.jpeg';
 ---
 
 <section id="hero">
@@ -9,7 +11,14 @@ import Clock from "./Clock.astro";
         <div class="hero-content">
             <div class="hero-image">
                 <div class="hero-image-glow-container">
-                    <img src="/images/profile-picture.jpeg" alt="Portrait">
+                    <Image
+                        src={profilePic}
+                        widths={[420, 840]}
+                        sizes="(max-width: 860px) 180px, 210px"
+                        alt="Kristófer Orri Svavarsson"
+                        loading="eager"
+                        fetchpriority="high"
+                    />
                 </div>
             </div>
             <div class="hero-text">
