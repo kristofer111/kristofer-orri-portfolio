@@ -6,7 +6,7 @@
 
 .about-container {
     display: grid;
-    grid-template-columns: 1.267fr 1fr;
+    grid-template-columns: 1.244fr 1fr;
     column-gap: 5.5rem;
 
     h3 {
