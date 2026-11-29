@@ -58,11 +58,16 @@ const { project } = Astro.props
                     </a>
             }
             {project.github &&
-                    <a href={project.github} class="github-link" target="_blank">
+                    <a
+                        href={project.github}
+                        class="github-link"
+                        target="_blank"
+                        aria-label={`${project.title} on GitHub`}
+                    >
                         <img
                             src="/icons/github-round.svg"
                             class="github-link-icon"
-                            alt=""
+                            alt="GitHub logo"
                         />
                     </a>
             }
