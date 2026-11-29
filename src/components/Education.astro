@@ -1,6 +1,9 @@
 ---
 import "../styles/global.css"
 import "../styles/education.css"
+import Image from "astro/components/Image.astro"
+import HRLogo from "../assets/images/HR_logo_hringur_transparent-cutout1-cutout.png"
+import ITULogo from "../assets/images/ITU-logo-orange.png"
 ---
 
 <section id="education">
@@ -16,7 +19,13 @@ import "../styles/education.css"
             <article class="education-item">
 
                 <div class="education-marker">
-                    <img class="hr-logo" src="/images/HR_logo_hringur_transparent-cutout1-cutout.png" alt="">
+                    <Image
+                        src={HRLogo}
+                        width={420}
+                        alt="HR logo"
+                        loading=lazy
+                        class="education-marker-img hr-logo"
+                    />
                 </div>
 
                 <div class="education-content">
@@ -51,7 +60,13 @@ import "../styles/education.css"
             <article class="education-item itu">
 
                 <div class="education-marker">
-                    <img src="/images/ITU-logo-orange.png" alt="">
+                    <Image
+                        src={ITULogo}
+                        width={420}
+                        alt="ITU logo"
+                        loading="lazy"
+                        class="education-marker-img"
+                    />
                 </div>
 
                 <div class="education-content">
