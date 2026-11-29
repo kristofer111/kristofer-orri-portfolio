@@ -13,7 +13,7 @@
 .link-and-copy-container {
     display: flex;
     align-items: center;
-    gap: 1.2rem;
+    gap: 1.1rem;
 }
 
 .connect-items-container .platform {
@@ -26,7 +26,6 @@
     color: #a3a3a3;
     font-family: "JetBrains Mono", serif;
     font-size: .85rem;
-
 
     background-image: linear-gradient(var(--highlight), var(--highlight));
     background-repeat: no-repeat;
@@ -73,7 +72,7 @@
 }
 
 .copy-button img {
-    width: 1rem;
+    width: .95rem;
     height: auto;
     transition:
             opacity 180ms ease,
