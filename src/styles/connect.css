@@ -13,7 +13,7 @@
 .link-and-copy-container {
     display: flex;
     align-items: center;
-    gap: 1.1rem;
+    gap: 1rem;
 }
 
 .connect-items-container .platform {
