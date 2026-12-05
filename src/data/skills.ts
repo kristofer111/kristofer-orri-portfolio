@@ -132,6 +132,11 @@ export const skills: Skill[] = [
         color: "#150458",
     },
     {
+        name: "Gurobipy",
+        categories: ["AI/ML"],
+        color: "#ee3524",
+    },
+    {
         name: "Jupyter Notebook",
         categories: ["AI/ML"],
         color: "#f37626",
