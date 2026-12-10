@@ -30,8 +30,7 @@
     inset: -.4rem;
     z-index: -1;
     border-radius: .4rem;
-    border: solid 1px #444;
-    background-color: #151717;
+    background-color: #181a1a;
     opacity: 0;
     transition: opacity 150ms ease;
 }
