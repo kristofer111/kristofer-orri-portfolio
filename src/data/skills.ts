@@ -68,7 +68,7 @@ export const skills: Skill[] = [
     },
     {
         name: "Flask",
-        categories: ["frameworks"],
+        categories: ["api", "frameworks"],
         color: "#eeeeee",
     },
     {
