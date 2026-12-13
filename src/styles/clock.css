@@ -23,7 +23,6 @@
     color: #999;
     font-size: .65rem;
     font-weight: 600;
-
 }
 
 @media (max-width: 440px) {
@@ -37,7 +36,8 @@
     }
 
     .clock-zone {
-        font-size: .35rem;
+        font-size: .45rem;
+        font-weight: 500;
     }
 }
 
